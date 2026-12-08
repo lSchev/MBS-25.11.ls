@@ -62,20 +62,19 @@
 .modal-open,.modal-open body{overflow:hidden}
 
 /* ===== Tema claro (referência referencia-gabriel/) — o escuro não muda ===== */
-:root:not([data-theme="dark"]) .section{padding:44px 0}
 :root:not([data-theme="dark"]) .lead{color:#1F1A1C}
-:root:not([data-theme="dark"]) .photo{border-radius:20px;box-shadow:0 8px 24px rgba(230,0,126,.12)}
+.photo{border-radius:20px}
+:root:not([data-theme="dark"]) .photo{box-shadow:0 8px 24px rgba(230,0,126,.12)}
 :root:not([data-theme="dark"]) .proc-card .photo-proc{box-shadow:none}
 :root:not([data-theme="dark"]) .intent-btn{border-color:#F3A9C2;color:var(--rosa-hover);box-shadow:0 2px 8px rgba(230,0,126,.08)}
-:root:not([data-theme="dark"]) .proc-dialog{border-color:#FBE0E8;border-radius:22px}
+.proc-dialog{border-radius:22px}
+:root:not([data-theme="dark"]) .proc-dialog{border-color:#FBE0E8}
 :root:not([data-theme="dark"]) .proc-dialog-body h4{color:var(--rosa)}
 @media (max-width:767px){
-  :root:not([data-theme="dark"]) .hero-text{text-align:center}
-  :root:not([data-theme="dark"]) .hero-text .lead{margin-inline:auto}
-  :root:not([data-theme="dark"]) .hero .actions{justify-content:center}
+  .hero-text{text-align:center}
+  .hero-text .lead{margin-inline:auto}
+  .hero .actions{justify-content:center}
 }
-@media (min-width:768px){:root:not([data-theme="dark"]) .section{padding:64px 0}}
-:root:not([data-theme="dark"]) .grid + .center{margin-top:24px}
 
 /* =====================================================================
    VISUAL REFERÊNCIA GABRIEL — por seção
@@ -129,7 +128,7 @@
 .chamada h2 .pk{font-style:italic;display:block}
 .chamada p{font-size:1.08rem;margin-bottom:.45em}
 .chamada .brush-hl{font-style:italic}
-.chamada .cta-row{margin-top:26px}
+
 
 /* Como funciona (print 05) e Remarcar/Dúvidas (print 09) */
 .cf-intro{max-width:640px;margin:0 auto;text-align:center;font-size:1.05rem}
@@ -230,3 +229,50 @@ main#conteudo::before{background-image:url("data:image/svg+xml,%3Csvg xmlns='htt
   .text-card .pill-hl{font-size:.98rem;padding:.4em .9em}
   .text-card .valores-fim .brush-strong{font-size:1.15rem}
 }
+
+/* Foto em pé seguida do cartão rosa (seção "Muito prazer"): mesmo respiro de 22px das outras seções */
+.container>.photo-portrait+.text-card{margin-top:22px}
+
+/* Cards de procedimento alinhados: título e descrição com altura fixa (descrição em até 3 linhas,
+   texto completo no popup), Efeito/Sessão logo abaixo e o botão Ver detalhes preso no rodapé do card */
+.proc-card{display:flex;flex-direction:column}
+.proc-card h3{min-height:2.4em}
+.proc-card .desc{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;line-clamp:3;overflow:hidden;min-height:4.8em;line-height:1.6}
+.proc-card .stats{margin-bottom:14px}
+.proc-card>.btn{align-self:flex-start;margin-top:auto}
+@media (max-width:599px){.proc-card h3{min-height:0}.proc-card .desc{min-height:0}}
+
+/* Botão "Ver todos os procedimentos": respiro acima e abaixo, centralizado */
+.grid+p.center{margin:32px 0 48px;text-align:center}
+/* Grade com 2 ou 3 colunas: cada parte do card (foto, título, descrição, Efeito/Sessão, botão)
+   fica na mesma linha que a dos vizinhos, mesmo quando um título ocupa mais linhas */
+@media (min-width:600px){
+  @supports (grid-template-rows:subgrid){
+    .proc-card{display:grid;grid-row:span 5;grid-template-rows:subgrid;row-gap:0;align-content:start}
+    .proc-card h3,.proc-card .desc{min-height:0}
+    .proc-card>.btn{align-self:end;justify-self:start;margin-top:0}
+    .proc-card .stats{align-self:start}
+  }
+}
+
+/* ===== Escala única de espaçamento (igual nos 2 temas e em todas as larguras) =====
+   - seção: 44px em cima/embaixo no celular, 64px a partir de 768px (hero e aberturas de página também)
+   - foto -> cartão: 22px
+   - cartão de texto -> próximo bloco na mesma seção (ex.: introdução -> grade): 32px
+   - bloco de botão que leva a outra página/expande: 32px acima e 48px abaixo;
+     quando é o último item dentro de um cartão, 32px acima e o próprio padding do cartão embaixo */
+.section,.page-head,.hero{padding:44px 0}
+@media (min-width:768px){.section,.page-head,.hero{padding:64px 0}}
+.text-card+*{margin-top:32px}
+.grid+p.center,.cta-row{margin:32px 0 48px}
+.text-card>.btn{display:flex;width:fit-content;margin-top:32px}
+.text-card.center>.btn,.center>.text-card>.btn{margin-inline:auto}
+.text-card>.cta-row:last-child,.text-card>p.center:last-child{margin-bottom:0}
+.hero .actions{margin-top:32px}
+.icard p:has(>.btn-cta){margin-top:32px}
+.icard p:has(>.btn-cta):last-child{margin-bottom:0}
+
+/* Foto e cartão empilhados no celular (Clínica, Sala): 22px entre eles, sem somar o espaço da grade */
+@media (max-width:767px){.split{gap:22px}.split>.photo+.text-card,.split>.text-card+.photo{margin-top:0}}
+/* Título do hero numa linha só no computador, igual nos 2 temas (tamanho acompanha a largura da coluna) */
+@media (min-width:1024px){.h1-main{white-space:nowrap;font-size:min(47px,calc((100vw - 140px) / 20.8))}}

@@ -82,7 +82,8 @@ a{color:var(--link)}
 
 /* ===== Tema claro: tipografia (referência referencia-gabriel/) =====
    Só vale quando o tema NÃO é escuro. */
-:root:not([data-theme="dark"]) body{line-height:1.6}
-:root:not([data-theme="dark"]) h1,:root:not([data-theme="dark"]) h2{font-weight:700;letter-spacing:-.01em}
-:root:not([data-theme="dark"]) main h3,:root:not([data-theme="dark"]) .proc-dialog h3{font-weight:700;color:var(--rosa)}
+body{line-height:1.6}
+h1,h2{font-weight:700;letter-spacing:-.01em}
+main h3,.proc-dialog h3{font-weight:700}
+:root:not([data-theme="dark"]) main h3,:root:not([data-theme="dark"]) .proc-dialog h3{color:var(--rosa)}
 :where(:root:not([data-theme="dark"])) main p{color:#1F1A1C}

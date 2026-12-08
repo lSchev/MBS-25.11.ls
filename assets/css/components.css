@@ -92,7 +92,7 @@
 .chat-input::placeholder{color:var(--cinza-ph-texto)}
 .chat-send{flex:none;display:flex;align-items:center;justify-content:center;width:44px;height:44px;border:0;border-radius:50%;background:var(--rosa);color:#fff;cursor:pointer}
 .chat-send svg{width:20px;height:20px}
-@media (min-width:769px){.chat{left:auto;right:16px;bottom:100px;width:360px;height:520px;max-height:calc(100vh - 180px)}}
+@media (min-width:769px){.chat{left:auto;right:22px;bottom:22px;width:360px;height:520px;max-height:calc(100vh - 180px)}}
 
 /* Placeholder cinza (no lugar de fotos) */
 .ph{display:flex;align-items:center;justify-content:center;text-align:center;background:var(--cinza-ph);color:var(--cinza-ph-texto);border-radius:var(--radius);padding:16px;font-size:.9rem;font-weight:600;letter-spacing:.02em;width:100%}
@@ -146,13 +146,15 @@ a.card:hover{border-color:var(--rosa)}
 :root:not([data-theme="dark"]) .pillbar{background:#fff;border-bottom-color:#F7D3DE}
 :root:not([data-theme="dark"]) .pill{box-shadow:0 1px 3px rgba(230,0,126,.08)}
 :root:not([data-theme="dark"]) .pill:hover{background:var(--rosa);border-color:var(--rosa);color:#fff}
-:root:not([data-theme="dark"]) .card{border-radius:20px;border-color:#FBE0E8;box-shadow:0 6px 20px rgba(230,0,126,.10)}
-:root:not([data-theme="dark"]) .card-plain{padding:20px 22px}
-:root:not([data-theme="dark"]) .card-plain h3{margin-bottom:.35em}
-:root:not([data-theme="dark"]) .card-plain p{margin:0}
+.card{border-radius:20px}
+:root:not([data-theme="dark"]) .card{border-color:#FBE0E8;box-shadow:0 6px 20px rgba(230,0,126,.10)}
+.card-plain{padding:20px 22px}
+.card-plain h3{margin-bottom:.35em}
+.card-plain p{margin:0}
 :root:not([data-theme="dark"]) .stats{border-color:#F7D3DE}
 :root:not([data-theme="dark"]) .stats dt{color:var(--rosa)}
-:root:not([data-theme="dark"]) .map{border-radius:20px;box-shadow:0 6px 20px rgba(230,0,126,.10)}
+.map{border-radius:20px}
+:root:not([data-theme="dark"]) .map{box-shadow:0 6px 20px rgba(230,0,126,.10)}
 
 /* =====================================================================
    VISUAL REFERÊNCIA GABRIEL (prints em referencia-gabriel/)
@@ -200,7 +202,7 @@ a.card:hover{border-color:var(--rosa)}
 .btn-cta-2{background:linear-gradient(180deg,#FF93C9 0%,#FF6EB4 50%,#F0519E 100%);box-shadow:0 8px 18px rgba(240,81,158,.3)}
 .btn-cta-sm{min-height:46px;font-size:.95rem;padding:8px 18px;gap:10px}
 .btn-cta-sm .icon{width:22px;height:22px}
-.cta-row{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin:22px 0 6px}
+.cta-row{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin:32px 0 48px}
 .cta-row .btn-cta{flex:1 1 220px;max-width:460px}
 
 /* Card com ícone: quadradinho rosa | linha rosa | título + texto */
