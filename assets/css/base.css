@@ -14,24 +14,30 @@
   --brand:#E6007E;
   --titulo-destaque:#E6007E; /* h1 e h2 */
   --fundo:#FDECEF;
-  --body-grad:linear-gradient(180deg,#FFF3F7 0%,#FDECEF 100%);
+  --body-grad:linear-gradient(180deg,#FFF5F8 0%,#FDECEF 45%,#FBE3EA 100%);
   --fundo-alt:#FFFFFF;
   --header-bg:#FFFFFF;
-  --secao-suave:#F9A8BC;
-  --hero-bg:linear-gradient(160deg,#F9A8BC 0%,#FDECEF 62%,#FFFFFF 100%);
+  --secao-suave:linear-gradient(180deg,#FDECEF 0%,#FBDDE6 100%);
+  --hero-bg:linear-gradient(180deg,#F9C9D6 0%,#FDE3EA 55%,#FDECEF 100%);
   --footer-bg:#E6007E;
   --bege:#FFFFFF;          /* cards */
   --texto:#1A1A1A;
   --titulo:#1A1A1A;
-  --linha:#F4CBD6;
-  --pill-bg:#FFFFFF; --pill-borda:#F9A8BC; --pill-texto:#B00062;
+  --linha:#F7D3DE;
+  --pill-bg:#FFFFFF; --pill-borda:#F3A9C2; --pill-texto:#C2006B;
   --tab-texto-escuro:#1A1A1A;
   --cinza-ph:#D9D6D6; --cinza-ph-texto:#6B6266;
   --bolha-out:#F9A8BC; --bolha-out-texto:#1A1A1A;
   --wa:#25D366;            /* verde WhatsApp: SÓ no balão flutuante */
+  /* visual referência Gabriel */
+  --tile:#FDE3EA;          /* quadradinho rosa claro atrás dos ícones */
+  --card-soft:rgba(251,214,226,.55); /* card rosa claro (passos, contato) */
+  --hl:#F9C9D6;            /* fundo de pincel rosa claro */
+  --card-sombra:0 6px 20px rgba(230,0,126,.10);
   --radius:14px; --container:1080px; --header-h:64px;
   --font:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
   --font-titulo:Georgia,"Times New Roman",serif;
+  --font-script:"Segoe Script","Brush Script MT","Snell Roundhand",cursive;
 }
 :root[data-theme="dark"]{
   color-scheme:dark;
@@ -53,6 +59,7 @@
   --pill-bg:#171116; --pill-borda:#4A1F37; --pill-texto:#FF8CC4;
   --cinza-ph:#2A2026; --cinza-ph-texto:#C9B8C1;
   --bolha-out:#E6007E; --bolha-out-texto:#FFFFFF;
+  --tile:rgba(255,110,180,.14); --card-soft:rgba(255,110,180,.08); --hl:rgba(230,0,126,.35); --card-sombra:none;
 }
 *,*::before,*::after{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;background:var(--fundo)}
@@ -72,3 +79,10 @@ a{color:var(--link)}
 }
 @media (min-width:769px){body{padding-bottom:0}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+/* ===== Tema claro: tipografia (referência referencia-gabriel/) =====
+   Só vale quando o tema NÃO é escuro. */
+:root:not([data-theme="dark"]) body{line-height:1.6}
+:root:not([data-theme="dark"]) h1,:root:not([data-theme="dark"]) h2{font-weight:700;letter-spacing:-.01em}
+:root:not([data-theme="dark"]) main h3,:root:not([data-theme="dark"]) .proc-dialog h3{font-weight:700;color:var(--rosa)}
+:where(:root:not([data-theme="dark"])) main p{color:#1F1A1C}
