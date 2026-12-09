@@ -340,3 +340,26 @@ Entradas em ordem cronológica. Nunca apagar entradas antigas; só acrescentar n
 **Pendências / opções:**
 - Recomendo conferir o header em 360px, claro e escuro, quando você olhar o site.
 - As pendências antigas continuam abertas (formas de pagamento no rodapé, perguntas e respostas temporárias, explicação do Preenchimento Olheiras, botões no fim dos cartões).
+
+
+## 2026-12-09 — Sobre: textos completos do Gabriel e foto da fachada
+
+**O que foi pedido:** em `sobre.html`, restaurar os textos completos de "Nossa história" e da seção da Gabi (novo título "Conheça a mulher por trás da Maria Bocuda!") e colocar `gabi-fachada.jpg` como primeira foto da página.
+
+**Arquivos alterados:**
+- `sobre.html`
+
+**O que ficou pronto:**
+- "Nossa história" com os 7 parágrafos enviados, sem mudar palavra.
+- Título trocado e os 7 blocos de texto da Gabi, com a assinatura "Com carinho, / Dra. Gabi Almeida" num bloco só.
+- Foto da fachada com a classe, o `alt` e as medidas pedidas.
+- A antiga seção única virou duas seções iguais, uma depois da outra: fachada + "Nossa história" e `dra-gabi.jpg` + "Conheça a mulher...". Sem isso, três itens quebrariam as duas colunas no tablet e no computador. A tag da `dra-gabi.jpg` não mudou.
+- Testado no Edge em 360, 768 e 1280px, claro e escuro: sem rolagem horizontal, header com 64px (confere também a troca do logo) e as duas fotos carregando.
+
+**O que NÃO foi feito e por quê:**
+- Não mexi na meta description, nos valores, em "A clínica por dentro", no rodapé nem em outros arquivos, como pedido.
+- Não testei em celular de verdade.
+
+**Pendências / opções:**
+- As duas fotos ficam à esquerda no tablet e no computador. Opção: alternar (a da Gabi à direita). Recomendo manter como está, a menos que você prefira alternar.
+- As pendências antigas continuam abertas (formas de pagamento no rodapé, perguntas e respostas temporárias, explicação do Preenchimento Olheiras, botões no fim dos cartões, meta description de `sobre.html` citando a Dra. Gabi).
