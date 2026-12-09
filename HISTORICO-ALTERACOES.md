@@ -235,3 +235,108 @@ Entradas em ordem cronológica. Nunca apagar entradas antigas; só acrescentar n
 - **Posição de "Antes de vir":** se preferir logo abaixo do passo 4, preciso de 1 linha de CSS para o espaço acima do título. Recomendação: manter onde está.
 - **Textos temporários em "Principais dúvidas":** os 6 procedimentos originais ainda têm as perguntas e respostas temporárias do começo do projeto. Recomendação: apagar ou trocar por textos do Guia.
 - **Explicação do Preenchimento Olheiras:** ainda é o texto temporário do começo do projeto.
+
+---
+
+## 2026-12-09 15:51 — Plaquinha no logo, nome Malar, produto do Bioestimulador, 3ª coluna nos cards e aviso no rodapé
+
+**Pedido:** 7 mudanças:
+1. Logo com plaquinha no header.
+2. "Preenchimento Facial / Malar" passa a "Preenchimento Malar" (só o nome visível).
+3. Botão "Tirar olheira" vira "Suavizar olheiras".
+4. Produto do Bioestimulador no popup.
+5. Skinbooster sem mudanças.
+6. Cards de preenchedores com 3 colunas.
+7. Aviso no rodapé, sem formas de pagamento.
+
+**Arquivos alterados:**
+- `index.html`, `sobre.html`, `como-funciona.html`, `contato.html`, `procedimentos/index.html`
+- `assets/js/procedimentos.js`
+- `assets/css/components.css`
+
+**O que ficou pronto:**
+1. **Plaquinha do logo:**
+   - O arquivo do logo é o mesmo. Ele ganhou um quadro rosa claro com cantos arredondados, friso interno, borda sutil e sombra leve, no estilo da placa da fachada.
+   - Igual nos dois temas. O header continua com 64px, e a plaquinha mede 139×50px.
+   - Conferido em 360, 768 e 1280px nas 5 páginas: não encosta nos botões do header.
+2. **Malar:**
+   - O título no popup, o h3 e o alt do card (home e página Procedimentos) e a pílula da barra (5 páginas) agora dizem "Preenchimento Malar".
+   - O slug, o nome do arquivo da imagem e os links não mudaram.
+3. **Botão:** "Suavizar olheiras", com o mesmo destino e o mesmo `data-proc="olheiras"`. Os outros 4 botões não mudaram.
+4. **Bioestimulador:** o popup mostra o dado "Produto: Hidroxiapatita de cálcio 35% (350mg/ml)", com o texto exato. Resultado, Duração, Sessão, descrição e cuidados não mudaram. O card da página também não mudou.
+5. **Skinbooster:** nada mudou (conferido por script).
+6. **Cards com 3 colunas:**
+   - 10 procedimentos ganharam "Resultado final: 15 dias" no card e no popup: Preenchimento Labial, Malar, Olheiras, Bigode Chinês, Mento, Pré-jowls, Linhas de marionete, Mandíbula, Nariz e Têmporas.
+   - Botox ganhou "Retoque: 15 dias".
+   - MB na Régua e Harmonização Facial MB passaram de "Em média, 15 dias" para "15 dias".
+   - Efeito, Sessão e os textos de cuidados não mudaram.
+   - Conferido: cards alinhados em 360, 768, 1024 e 1280px, nos dois temas, e popups dos 15 procedimentos testados.
+7. **Aviso no rodapé:** a frase pedida está nas 5 páginas, logo abaixo da linha da responsável técnica. Nenhuma forma de pagamento foi adicionada. O aviso usa um pequeno estilo próprio (letra menor e espaço acima) no `components.css`.
+- Testes: teste de estouro com 0 problemas.
+
+**O que NÃO foi feito e por quê:**
+- **Formas de pagamento:** não foram acrescentadas, porque o Gabriel não confirmou quais a clínica aceita.
+- **Fórmula do Skinbooster:** não entrou em lugar nenhum, porque o Gabriel pediu só o nome.
+- **Imagem do logo:** não foi trocada, como pedido.
+
+**Pendências / opções oferecidas:**
+- **Formas de pagamento no rodapé:** aguardando o Gabriel confirmar quais a clínica aceita. Recomendação: só adicionar depois da confirmação por escrito.
+- **Subtítulo do logo:** o texto "Dra. Gabi Almeida" do logo é branco e fica sobre o rosa da plaquinha. Está legível, mas com pouco contraste.
+  - Recomendação: se quiser mais contraste, trocar por uma versão do logo com o subtítulo escuro.
+- **Pendências antigas:**
+  - Perguntas e respostas temporárias de 6 procedimentos.
+  - Explicação do Preenchimento Olheiras.
+  - Botões no fim dos cartões.
+
+---
+
+## 2026-12-09 16:21 — "a Gabi" vira "nossa equipe" em 4 textos
+
+**Pedido:** trocar "a Gabi" por "nossa equipe" em 4 textos: o resumo de Como funciona na home, a resposta da dúvida do Bigode Chinês, a resposta da dúvida do Bioestimulador e a meta description de `como-funciona.html`.
+
+**Arquivos alterados:**
+- `index.html`
+- `como-funciona.html`
+- `assets/js/procedimentos.js`
+
+**O que ficou pronto:**
+- **Home, Como funciona:** "…nossa equipe avalia e tira suas dúvidas, e aí você agenda com calma. Sem pressão e sem enrolação."
+- **Bigode Chinês, campo "a":** "Depende da profundidade, nossa equipe avalia na consulta."
+- **Bioestimulador, campo "a":** "Geralmente 2 a 3 sessões, com intervalo que nossa equipe define."
+- **Meta description de Como funciona:** "…Simples, sem enrolação e com nossa equipe te explicando tudo."
+- Cada frase antiga existia uma vez só e foi trocada por inteiro. O \`procedimentos.js\` continua sem erro.
+- Conferido que o texto antigo não sobrou em nenhum arquivo.
+
+**O que NÃO foi feito e por quê:**
+- Não mexi nos trechos que o pedido mandou manter:
+  - "Quem é a Gabi" em \`sobre.html\`
+  - a apresentação da fundadora na home ("Muito prazer, eu sou a Dra. Gabi Almeida…")
+  - a assinatura e o botão "Conheça a Dra. Gabi"
+  - o rodapé da Responsável Técnica (obrigação legal)
+  - os textos \`alt\` das fotos e do logo
+- A meta description de \`sobre.html\` também cita a Dra. Gabi Almeida e ficou como está. Isso não estava na lista de trocas.
+
+**Pendências / opções oferecidas:** nenhuma nova. As pendências antigas continuam abertas (formas de pagamento no rodapé, perguntas e respostas temporárias, explicação do Preenchimento Olheiras, botões no fim dos cartões).
+
+
+## 2026-12-09 17:25 — Plaquinha real da marca no logo; plaquinha em CSS removida
+
+**O que foi pedido:** usar o `logo-maria-bocuda.png` (plaquinha real, 2600x1067, já substituído na pasta), remover a plaquinha feita em CSS e ajustar os atributos do logo no header.
+
+**Arquivos alterados:**
+- `assets/css/components.css`
+- `index.html`, `sobre.html`, `como-funciona.html`, `contato.html`, `procedimentos/index.html`
+
+**O que ficou pronto:**
+- Removida por completo a regra `.site-header .brand:has(.brand-logo)` (fundo rosa, borda, friso interno e sombra) e o comentário dela.
+- Mantido `.site-header .brand-logo` com `height:42px` e `width:auto`.
+- Nas 5 páginas, o logo do header agora tem `width="107" height="44"` (antes 124x44). Nada mais mudou no header.
+
+**O que NÃO foi feito e por quê:**
+- Não gerei nem editei imagem; usei só o arquivo que já estava na pasta.
+- Não abri o site no navegador para conferir a altura de 64px do header nos dois temas. A mudança só tira padding e borda do logo, então o header não deve crescer, mas não testei.
+- Não mexi em outros arquivos, textos ou imagens. A regra `.brand-logo{height:44px}` em `pages.css` ficou como estava, porque o pedido era só `components.css`; no header ela é sobrescrita pelos 42px.
+
+**Pendências / opções:**
+- Recomendo conferir o header em 360px, claro e escuro, quando você olhar o site.
+- As pendências antigas continuam abertas (formas de pagamento no rodapé, perguntas e respostas temporárias, explicação do Preenchimento Olheiras, botões no fim dos cartões).

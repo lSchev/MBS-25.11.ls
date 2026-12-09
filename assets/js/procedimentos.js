@@ -19,6 +19,10 @@
         [
           "Sessão",
           "60 min"
+        ],
+        [
+          "Resultado final",
+          "15 dias"
         ]
       ],
       "ex": "Bocuda, bora conquistar aquele bocão de milhões? O preenchimento labial com ácido hialurônico ajuda a valorizar o volume, o contorno, a definição e a hidratação dos lábios, respeitando suas características e o resultado que você deseja. Seja uma boquinha delicada ou um bocão poderoso, aqui a gente ama uma BUBU! Entrou gatona, saiu ainda mais bocuda!",
@@ -37,6 +41,10 @@
         [
           "Sessão",
           "60 min"
+        ],
+        [
+          "Retoque",
+          "15 dias"
         ]
       ],
       "ex": "Gatíssima, sabe aquelas linhas que aparecem quando você sorri, franze a testa ou faz cara de brava? O Botox ajuda a suavizar as linhas causadas pela contração muscular, valorizando sua expressão. Três regiões: testa, glabela (entre as sobrancelhas) e pés de galinha (ao redor dos olhos). Retorno após 15 dias, com retoque incluso, caso necessário, sem custo adicional.",
@@ -45,7 +53,7 @@
       "a": "Não, a dose é pensada pra suavizar, não pra travar."
     },
     "preenchimento-facial": {
-      "title": "Preenchimento Facial / Malar",
+      "title": "Preenchimento Malar",
       "img": "proc-preenchimento-facial.jpg",
       "stats": [
         [
@@ -55,6 +63,10 @@
         [
           "Sessão",
           "60 min"
+        ],
+        [
+          "Resultado final",
+          "15 dias"
         ]
       ],
       "ex": "Deusa, esse é o preenchimento das maçãs do rosto! Ajuda a repor volume e valorizar o contorno facial.",
@@ -73,6 +85,10 @@
         [
           "Sessão",
           "60 min"
+        ],
+        [
+          "Resultado final",
+          "15 dias"
         ]
       ],
       "ex": "Preenche só a depressão embaixo do olho, com ácido hialurônico. Não é pra todo mundo, por isso a avaliação é importante.",
@@ -91,12 +107,16 @@
         [
           "Sessão",
           "60 min"
+        ],
+        [
+          "Resultado final",
+          "15 dias"
         ]
       ],
       "ex": "Ajuda a suavizar as marcas entre o nariz e a boca, valorizando a expressão do rosto.",
       "cu": "O que esperar: dor leve, inchaço e hematomas (roxinhos). O que fazer: compressas frias nas primeiras 72h. O que não fazer: atividades físicas intensas e álcool por 48h; não se expor ao sol até os roxinhos saírem; maquiagem só depois de 24h. O resultado final se estabiliza em média em 15 dias. Qualquer dúvida ou processo não descrito aqui, entre em contato com a clínica.",
       "q": "Precisa de quantas seringas?",
-      "a": "Depende da profundidade, a Gabi avalia na consulta."
+      "a": "Depende da profundidade, nossa equipe avalia na consulta."
     },
     "bioestimulador": {
       "title": "Bioestimulador de Colágeno",
@@ -113,12 +133,16 @@
         [
           "Sessão",
           "60 min"
+        ],
+        [
+          "Produto",
+          "Hidroxiapatita de cálcio 35% (350mg/ml)"
         ]
       ],
       "ex": "Gatona, se a ideia é cuidar da firmeza e da qualidade da pele, o bioestimulador pode ser uma opção. Ele estimula a produção de colágeno aos poucos.",
       "cu": "O que esperar: dor leve, inchaço e hematomas (roxinhos). O que fazer: massagem por 5 dias, 5 vezes ao dia, por 5 minutos; compressa gelada se necessário. O que não fazer: atividades físicas, álcool e maquiagem por 24h; evitar exposição solar até todos os roxinhos saírem; evitar medicamentos do tipo antibiótico, anti-inflamatório e relaxante muscular. O resultado final do procedimento é com 3 meses. Qualquer dúvida ou processo não descrito aqui, entre em contato com a clínica.",
       "q": "Quantas sessões?",
-      "a": "Geralmente 2 a 3 sessões, com intervalo que a Gabi define."
+      "a": "Geralmente 2 a 3 sessões, com intervalo que nossa equipe define."
     },
     "skinbooster": {
       "title": "Skinbooster",
@@ -153,7 +177,7 @@
         ],
         [
           "Resultado final",
-          "Em média, 15 dias"
+          "15 dias"
         ]
       ],
       "ex": "Quer ficar na régua, Grande Goxtosa? A MB na Régua combina três preenchimentos: mento, nariz e boca. Trabalhamos essas regiões em conjunto para valorizar as proporções e a harmonia do seu perfil.",
@@ -173,7 +197,7 @@
         ],
         [
           "Resultado final",
-          "Em média, 15 dias"
+          "15 dias"
         ]
       ],
       "ex": "Realce a sua beleza de forma completa e personalizada! A Harmonização MB utiliza o ácido hialurônico para equilibrar, definir e valorizar os contornos do seu rosto, respeitando suas características e mantendo a sua naturalidade.",
@@ -220,6 +244,10 @@
         [
           "Sessão",
           "60 min"
+        ],
+        [
+          "Resultado final",
+          "15 dias"
         ]
       ],
       "ex": "Quer valorizar seu perfil, lindona? O preenchimento do queixo ajuda a melhorar a projeção e a harmonia do rosto.",
@@ -236,6 +264,10 @@
         [
           "Sessão",
           "60 min"
+        ],
+        [
+          "Resultado final",
+          "15 dias"
         ]
       ],
       "ex": "Ajuda a suavizar as depressões ao lado do queixo, valorizando a continuidade do contorno facial.",
@@ -252,6 +284,10 @@
         [
           "Sessão",
           "60 min"
+        ],
+        [
+          "Resultado final",
+          "15 dias"
         ]
       ],
       "ex": "Sabe aquelas linhas que descem dos cantinhos da boca? O preenchimento pode suavizá-las, dependendo da profundidade.",
@@ -268,6 +304,10 @@
         [
           "Sessão",
           "60 min"
+        ],
+        [
+          "Resultado final",
+          "15 dias"
         ]
       ],
       "ex": "Gatíssima, quer um contorno facial mais definido e marcante? O preenchimento de mandíbula com ácido hialurônico valoriza os ângulos e o contorno do rosto. O planejamento é personalizado durante a avaliação.",
@@ -284,6 +324,10 @@
         [
           "Sessão",
           "60 min"
+        ],
+        [
+          "Resultado final",
+          "15 dias"
         ]
       ],
       "ex": "Deusa, sabe aquele nariz de burguesinha que a gente ama? A rinomodelação com ácido hialurônico ajuda a suavizar irregularidades, valorizar o contorno e a projeção da pontinha do nariz, deixando o perfil mais harmonioso.",
@@ -300,6 +344,10 @@
         [
           "Sessão",
           "60 min"
+        ],
+        [
+          "Resultado final",
+          "15 dias"
         ]
       ],
       "ex": "Ajuda a repor volume nas laterais da testa, suavizando o contorno e valorizando a harmonia facial.",

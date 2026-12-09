@@ -263,3 +263,9 @@ h2>.icon.inline-ico,h1>.icon.inline-ico{display:inline-block;width:1.1em;height:
 .stats dd{overflow-wrap:break-word;-webkit-hyphens:auto;hyphens:auto}
 /* O fundo de pincel tem respiro lateral; o parágrafo reserva esse espaço para não vazar */
 p:has(> .brush-hl),.icard p:has(> .brush-hl){padding-inline:.6em}
+
+/* ===== Logo: a plaquinha da marca já vem dentro da imagem, sem moldura em CSS ===== */
+.site-header .brand-logo{height:42px;width:auto}
+
+/* Aviso do rodapé */
+.f-aviso{margin-top:14px!important;font-size:.88rem;line-height:1.5;opacity:.92}
